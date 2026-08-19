@@ -28,6 +28,11 @@ export const siteConfig = {
   hoursAr: "ساعات الدوام الداخلي غير منشورة على الموقع",
   addressAr: "الأردن",
   promiseAr: "استشارة تغليف غذائي لا تُسعَّر آلةً إلا بعد اعتمادك",
+  engine: "خطوط تغليف",
+  gap: "الموقع تأخر في الفحص الآلي. نبني على البطاقة والنطاق المعلن دون اختراع آلات.",
+  industry: "تعبئة وتغليف",
+  hero: "صاحب المصنع الغذائي يشتري خطاً يقلل الهدر. الزيارة تتحول عرضاً بعد اعتمادك",
+  websiteHost: "jordanpackaging.com",
   developer: { nameAr: "م. صهيب الصالح", phone: "962787523192", prefill: "Jopack" },
 } as const;
 export function getDiscoveryFormUrl(): string { return readPublic("NEXT_PUBLIC_DISCOVERY_FORM_URL"); }
